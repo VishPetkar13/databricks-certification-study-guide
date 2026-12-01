@@ -1,0 +1,1 @@
+python -m http.server 8080 --directory "%~dp0practice" --bind 127.0.0.1
